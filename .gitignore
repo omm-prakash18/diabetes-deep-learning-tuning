@@ -1,0 +1,7 @@
+# Python / Jupyter artifacts
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# KerasTuner trial logs directory
+keras_tuner_dir/
